@@ -1,0 +1,5 @@
+[INFO] 2026-06-18T11:19:13.815Z - Navigating to https://www.saucedemo.com/
+[INFO] 2026-06-18T11:19:16.033Z - Filling #user-name
+[INFO] 2026-06-18T11:19:16.548Z - Filling #password
+[INFO] 2026-06-18T11:19:16.839Z - Clicking #login-button
+Product Name Count: 6

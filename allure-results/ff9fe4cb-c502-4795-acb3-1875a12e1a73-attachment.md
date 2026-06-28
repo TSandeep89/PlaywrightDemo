@@ -1,0 +1,206 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e5]:
+      - link "Website for automation practice" [ref=e8]:
+        - /url: /
+        - img "Website for automation practice" [ref=e9]
+      - list [ref=e12]:
+        - listitem [ref=e13]:
+          - link " Home" [ref=e14]:
+            - /url: /
+            - generic [ref=e15]: 
+            - text: Home
+        - listitem [ref=e16]:
+          - link " Products" [ref=e17]:
+            - /url: /products
+            - generic [ref=e18]: 
+            - text: Products
+        - listitem [ref=e19]:
+          - link " Cart" [ref=e20]:
+            - /url: /view_cart
+            - generic [ref=e21]: 
+            - text: Cart
+        - listitem [ref=e22]:
+          - link " Logout" [ref=e23]:
+            - /url: /logout
+            - generic [ref=e24]: 
+            - text: Logout
+        - listitem [ref=e25]:
+          - link " Delete Account" [ref=e26]:
+            - /url: /delete_account
+            - generic [ref=e27]: 
+            - text: Delete Account
+        - listitem [ref=e28]:
+          - link " Test Cases" [ref=e29]:
+            - /url: /test_cases
+            - generic [ref=e30]: 
+            - text: Test Cases
+        - listitem [ref=e31]:
+          - link " API Testing" [ref=e32]:
+            - /url: /api_list
+            - generic [ref=e33]: 
+            - text: API Testing
+        - listitem [ref=e34]:
+          - link " Video Tutorials" [ref=e35]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=e36]: 
+            - text: Video Tutorials
+        - listitem [ref=e37]:
+          - link " Contact us" [ref=e38]:
+            - /url: /contact_us
+            - generic [ref=e39]: 
+            - text: Contact us
+        - listitem [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e42]: 
+            - text: Logged in as testuser
+  - generic [ref=e45]:
+    - generic [ref=e47]:
+      - heading "Category" [level=2] [ref=e48]
+      - generic [ref=e49]:
+        - heading " Women" [level=4] [ref=e52]:
+          - link " Women" [ref=e53]:
+            - /url: "#Women"
+            - generic [ref=e55]: 
+            - text: Women
+        - heading " Men" [level=4] [ref=e58]:
+          - link " Men" [ref=e59]:
+            - /url: "#Men"
+            - generic [ref=e61]: 
+            - text: Men
+        - heading " Kids" [level=4] [ref=e64]:
+          - link " Kids" [ref=e65]:
+            - /url: "#Kids"
+            - generic [ref=e67]: 
+            - text: Kids
+      - generic [ref=e68]:
+        - heading "Brands" [level=2] [ref=e69]
+        - list [ref=e71]:
+          - listitem [ref=e72]:
+            - link "(6) Polo" [ref=e73]:
+              - /url: /brand_products/Polo
+              - generic [ref=e74]: (6)
+              - text: Polo
+          - listitem [ref=e75]:
+            - link "(5) H&M" [ref=e76]:
+              - /url: /brand_products/H&M
+              - generic [ref=e77]: (5)
+              - text: H&M
+          - listitem [ref=e78]:
+            - link "(5) Madame" [ref=e79]:
+              - /url: /brand_products/Madame
+              - generic [ref=e80]: (5)
+              - text: Madame
+          - listitem [ref=e81]:
+            - link "(3) Mast & Harbour" [ref=e82]:
+              - /url: /brand_products/Mast & Harbour
+              - generic [ref=e83]: (3)
+              - text: Mast & Harbour
+          - listitem [ref=e84]:
+            - link "(4) Babyhug" [ref=e85]:
+              - /url: /brand_products/Babyhug
+              - generic [ref=e86]: (4)
+              - text: Babyhug
+          - listitem [ref=e87]:
+            - link "(3) Allen Solly Junior" [ref=e88]:
+              - /url: /brand_products/Allen Solly Junior
+              - generic [ref=e89]: (3)
+              - text: Allen Solly Junior
+          - listitem [ref=e90]:
+            - link "(3) Kookie Kids" [ref=e91]:
+              - /url: /brand_products/Kookie Kids
+              - generic [ref=e92]: (3)
+              - text: Kookie Kids
+          - listitem [ref=e93]:
+            - link "(5) Biba" [ref=e94]:
+              - /url: /brand_products/Biba
+              - generic [ref=e95]: (5)
+              - text: Biba
+    - generic [ref=e96]:
+      - generic [ref=e97]:
+        - img "ecommerce website products" [ref=e100]
+        - generic [ref=e102]:
+          - img "ecommerce website products" [ref=e103]
+          - heading "Men Tshirt" [level=2] [ref=e104]:
+            - text: Men
+            - link "Tshirt" [ref=e105] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e106]
+              - text: Tshirt
+          - paragraph [ref=e108]:
+            - text: "Category: Men >"
+            - link "Tshirts" [ref=e109] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e110]
+              - text: Tshirts
+            - link "Madame T-shirts" [ref=e112] [cursor=pointer]:
+              - img [ref=e114]
+              - text: Madame T-shirts
+          - img "ecommerce website products" [ref=e116]
+          - generic [ref=e117]:
+            - generic [ref=e118]: Rs. 400
+            - generic [ref=e119]: "Quantity:"
+            - spinbutton [ref=e120]: "1"
+            - button " Add to cart" [ref=e121] [cursor=pointer]:
+              - generic [ref=e122]: 
+              - text: Add to cart
+          - paragraph [ref=e123]: "Availability: In Stock"
+          - paragraph [ref=e124]: "Condition: New"
+          - paragraph [ref=e125]: "Brand: H&M"
+      - generic [ref=e126]:
+        - list [ref=e128]:
+          - listitem [ref=e129]:
+            - link "Write Your Review" [ref=e130]:
+              - /url: "#reviews"
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - textbox "Your Name" [ref=e134]
+            - textbox "Email Address" [ref=e135]
+          - textbox "Add Review Here!" [ref=e136]
+          - button "Submit" [ref=e137] [cursor=pointer]
+  - contentinfo [ref=e138]:
+    - generic [ref=e143]:
+      - heading "Subscription" [level=2] [ref=e144]
+      - generic [ref=e145]:
+        - textbox "Your email address" [ref=e146]
+        - button "" [ref=e147] [cursor=pointer]:
+          - generic [ref=e148]: 
+        - paragraph [ref=e149]:
+          - text: Get the most recent updates from
+          - text: our site and be updated your self...
+    - paragraph [ref=e153]: Copyright © 2021 All rights reserved
+  - text: 
+  - insertion [ref=e154]:
+    - iframe [ref=e157]:
+      - iframe [ref=f43e1]:
+        - generic [active]:
+          - generic [ref=f44e1]:
+            - generic [ref=f44e2]:
+              - generic:
+                - img [ref=f44e6] [cursor=pointer]
+                - button [ref=f44e8] [cursor=pointer]:
+                  - img [ref=f44e9]
+            - insertion [ref=f44e17]:
+              - generic [ref=f44e18]:
+                - link "Click Here" [ref=f44e19]:
+                  - /url: https://googleads.g.doubleclick.net/dbm/clk?sa=L&ai=CdCr3gPY8aribNYbF29gPsK_EoAPqko__hwHu88vU_BSeo5ia6UQQASD9tJ6VAWDl6uiD4A6gAYviiqAByAEJqAMByAObBKoEgAJP0E_-3PfpxL8yo_8xcWXeFs-_HKHS7XaLIm3QsDV7-xL4SvyoxpJfC0OpwIjLviIkKeZtoSy6zrOlS8NzL5DjYH9svQWis4Z4lvDHp2pzK2YchF-t5esEQSQfA_QebnyqANk8v0avfl5pTvux9VAtS4VoDepIh2WBAo7Xc_rW9WOs4cWiHNfM8Wk5OaHPkV7ThpDtGqC1OfoMLuqeMl4HAfj8l8HfAnRyCGwuKPwH2enBh3O2kOieVZJfiuwGTxGYOINQisvLy8N9YcRTbYXWq4mSc5_4tkUhQxmoMfR_vxGhE0vJRra6iVzswgZ_V5nKQ1_MR5yovQNWZlS1J4vCwASDxOa2zwXgBAOIBca2r4FXkAYBoAZNgAfdnfXfAqgHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAqgH59exAtgHANIIMwiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYjpbewouilQNgAYAKAZgLAcgLAYAMAaoNAklO6g0TCJri38KLopUDFYbiFgUdsBcRNPANAYgOCbAT1fDnItATANgTDYgUAtgUAdAVAcoWAgoA-BYBgBcBshcEGAJQBrIYCRICnWMYTSIBANAZAQ&ae=1&num=1&cid=CAQSiAIAEQoqgXXirfFG2ZLSFzoQAyhboF3oNhrJwv_lgt560Ip1GaBVGxTeKONIfSzyTv78-s8fb6OwIBTy-OTeTMjLM_U_nbNc4MfQ_KlP1DP596d2y-B8K_HU0D6TxxLGFY3JCAVKNCZ2pXz-gY4t0dFhVO8RSLbBDTGVJOlwYU-euwb1Qd4fPD2lOc_9-cN9oAvkD2KiFxjytbuYH6Tg2EQKOdnjkXyt4EaQCWfpJMjaIeb7NK4lSfCbaCc1euMLny52TpDi7XUbPwvZ1QK88bQiaNpGAox5U7-tnqhFhPofJuA7Kv8__5-eeFzt8Njc5Rmiq6j_M0RqRd2LuvlpyNJs0QlC-SqEn5IYAQ&sig=AOD64_2AWDPqTCNXE1nkGgjfQZQzd_GcLQ&client=ca-pub-1677597403311019&dbm_c=AKAmf-A6yHD4CPjwBYM9G7utDuLl6Mm_Tbif_B9Hb3w8VJ-7QAH7udMisFqQCd4PlEV12-34v6Kyclw1jxQTLVKlVrmqz6mVGCA6W5wTxvqi3F0vS3P4_MG0GqMk2RojjAJyRM87M4BwloVw0q6npEAM4srIKhLcPq8ALxSZtxyV_PsIX1EPKmnbKHGn0N0qF-_B4GEoFkB0kOTfRSd9Xja-K-pw14L5JoT4ha2Omb_AipXFlXtOBuUGCBwn3SNzsd-13h3EvJvxas_6bhS3XT1JZofKbRzbXA&cry=1&dbm_d=AKAmf-D0REY1tCT7uWZ4Jd94hZAgpdE5EDVqiLN2W3R6K8Imfv69NILnkRBeAXeYlEqKbQ7mETuWaHQOXucpcZLzph8OLj9gcsOgxaEkwQE58cG_Ep-E1yb7hR3272DXGTJSEs_z5L9ZE-xzagGT78g2b1HssWgd-NkUv6ts7Uu_eCMzO6fN7ZAWc89i1Hnkvy3wB75S6EMlIjsXa2PGHJ_9AMnAWDZZ8Lu3vivR61t5TEZ_N0RxW-S5rehuk0fH39FEW9wKByQUD4y3kfeVY6UJvt6yExV6GwrUqsnKbX6q_pypcaJxnA34j0M26Gpr0-bCim9wJmLighMCaWUXlypMslsevDP2-Nd0EVKMY5Mu_NrudzzWGAdudOVssbTCIcot5YHDAzIS_YiYIKq693hsjpAO_75KcyxMUFZN5ar9IRaTwQlbG7Nc0vTUxndmHr6dpT2-KpBfBhEdIesWlKnrCODHNG4QoyvDpYsNzF1Hajc6fBZ-rmK35trvhhhiuxVcGC3S4EQup8vz6wAR4bo21IijfzHE0jvFeamiBZELpS9YTIIha1V-97VT9n7SrLFi6rGHohM2jhHR4fVAC0kG1t7oKv3JqJ_SCjGh0LjDZOidlfzY6nxeHfHaprbM0bB0YJCL4kbmDH19q-d51mm_Bo6GJl0V_i-I1PJ7pg4VFR70yLWFw4xc9hUA1zLLG2SJSS4aDafvxaJR9VSMxSryP3Y7TTF9kg&adurl=https://servedby.flashtalking.com/click/7/296969;10358841;6099009;210;0/?us_privacy=!!US_PRIVACY!&ft_partnerimpid=ABAjH0gRUrOOrgvpQAP7K97XOxlT&ft_impID=023D6BD4-C78C-1ADD-19C5-F5B8D345A2CE&ft_section=23356758854&g=6750551B1F1915&random=26924.114838857193&ft_width=728&ft_height=90&url=https://www.adobe.com/in/creativecloud.html?sdid=PC1PQ9XF&mv=display&mv2=display
+                  - img "Click Here" [ref=f44e20]
+                - link "AdChoices arrow" [ref=f44e22]:
+                  - /url: https://www.flashtalking.com/consumer-privacy
+                  - img "AdChoices arrow" [ref=f44e23]
+                - link "Privacy Notification" [ref=f44e25]:
+                  - /url: https://www.flashtalking.com/consumer-privacy
+                  - img [ref=f44e26]
+                - link "Privacy Notification" [ref=f44e28]:
+                  - /url: https://www.flashtalking.com/consumer-privacy
+                  - img [ref=f44e29]
+          - iframe
+  - generic [ref=e158]:
+    - generic [ref=e159] [cursor=pointer]:
+      - img [ref=e161]
+      - link "Go to shopping options for Custom T-shirts" [ref=e163]: Custom T-shirts
+    - button "Close shopping anchor" [ref=e164]
+```

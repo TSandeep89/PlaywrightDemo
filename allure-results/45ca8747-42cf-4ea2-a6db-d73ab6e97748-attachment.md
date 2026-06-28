@@ -1,0 +1,282 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - link "text.skipToContent" [ref=e3]:
+      - /url: "#skip-to-content"
+    - link "text.skipToNavigation" [ref=e4]:
+      - /url: "#skiptonavigation"
+    - generic [ref=e5]:
+      - navigation:
+        - generic:
+          - generic:
+            - generic:
+              - list
+      - generic:
+        - list
+      - generic:
+        - list
+      - navigation [ref=e6]:
+        - generic [ref=e8]:
+          - generic [ref=e10]:
+            - text: F
+            - link [ref=e15]:
+              - /url: https://www.bunzlireland.ie/
+          - generic [ref=e18]:
+            - link "Sign in" [ref=e20] [cursor=pointer]:
+              - /url: /login
+            - button "G 0" [ref=e23] [cursor=pointer]:
+              - generic [ref=e25]: G
+              - generic [ref=e26]: "0"
+          - generic [ref=e32]:
+            - textbox "I'm looking for" [active] [ref=e33]: "*"
+            - button "N" [ref=e35] [cursor=pointer]:
+              - generic [ref=e36]: "N"
+      - navigation [ref=e37]:
+        - text: K
+        - generic [ref=e38]:
+          - list
+          - list [ref=e39]:
+            - listitem [ref=e40]:
+              - link "PPE & Safety" [ref=e43]:
+                - /url: "#"
+              - text: V T
+            - listitem [ref=e44]:
+              - link "Site Consumables & Equipment" [ref=e47]:
+                - /url: "#"
+              - text: V T
+            - listitem [ref=e48]:
+              - link "Cleaning" [ref=e51]:
+                - /url: "#"
+              - text: V T
+            - listitem [ref=e52]:
+              - link "Janitorial & Floor Care" [ref=e55]:
+                - /url: "#"
+              - text: V T
+            - listitem [ref=e56]:
+              - link "Washroom & Paper Hygiene" [ref=e59]:
+                - /url: "#"
+              - text: V T
+            - listitem [ref=e60]:
+              - link "Healthcare" [ref=e63]:
+                - /url: "#"
+              - text: V T
+            - listitem [ref=e64]:
+              - link "Catering" [ref=e67]:
+                - /url: "#"
+              - text: V T
+            - listitem [ref=e68]:
+              - link "Food & Beverages" [ref=e71]:
+                - /url: "#"
+              - text: V T
+            - listitem [ref=e72]:
+              - link "Sustainable Solutions" [ref=e75]:
+                - /url: "#"
+              - text: V T
+    - generic [ref=e77]:
+      - generic [ref=e78]:
+        - link [ref=e82]:
+          - /url: /Retail-Food-Services
+        - link [ref=e86]:
+          - /url: /Government-Healthcare
+        - link [ref=e90]:
+          - /url: /Catering-And-Facilities
+        - link [ref=e94]:
+          - /url: /Safety-Life-Science
+      - link [ref=e97]:
+        - /url: https://www.calameo.com/read/00768267110037991d2b3?authid=LQyzGsnl6sWe&utm_source=platform&utm_medium=email&utm_campaign=book_created&utm_content=html&utm_term=7682671
+      - generic [ref=e98]:
+        - link [ref=e102]:
+          - /url: /Advantage
+        - link [ref=e106]:
+          - /url: https://www.bunzlireland.ie/Proof-Of-Presence
+      - generic [ref=e107]:
+        - link [ref=e111]:
+          - /url: /Cleaning-~c~B
+        - link [ref=e115]:
+          - /url: /Janitorial-and-Floorcare~c~BI
+        - link [ref=e119]:
+          - /url: /Washroom-and-Paper-Hygiene~c~BC
+        - link [ref=e123]:
+          - /url: /Catering-/Foodservice-Packaging~c~CPPQ
+        - link [ref=e127]:
+          - /url: /PPE-and-Safety~c~A
+        - link [ref=e131]:
+          - /url: /PPE-and-Safety~c~A
+      - generic [ref=e143]:
+        - link [ref=e147]:
+          - /url: /Brands/Kimberly-Clark-Professional~c~KC
+        - link [ref=e151]:
+          - /url: /Brands/SC-Johnson-Professional~c~DEB?pages=2
+        - link [ref=e155]:
+          - /url: /Brands/Diversey~c~DIVERSEY%20?pages=2
+        - link [ref=e159]:
+          - /url: /Brands/Pal-International-~c~PAL
+        - link [ref=e163]:
+          - /url: /Brands/TENA~c~TENA?pages=2
+        - link [ref=e167]:
+          - /url: /Brands~c~brands?pages=2
+      - link [ref=e172]:
+        - /url: /Exclusive-Brands
+      - generic [ref=e173]:
+        - generic [ref=e174]:
+          - paragraph [ref=e175]:
+            - link "Download Our Healthcare brochure" [ref=e176]:
+              - /url: https://www.calameo.com/bunzlireland/read/0076826712e094bdcb10d?authid=LzpQQD9RL3Fj
+              - img "Download Our Healthcare brochure" [ref=e177]
+          - paragraph [ref=e178]
+        - generic [ref=e179]:
+          - paragraph [ref=e180]:
+            - link "Download Our PPE brochure" [ref=e181]:
+              - /url: https://www.calameo.com/bunzlireland/read/007682671fa6d76a58624
+              - img "Download Our PPE brochure" [ref=e182]
+          - paragraph [ref=e183]
+        - generic [ref=e184]:
+          - paragraph [ref=e185]:
+            - link "Download Our Essentials brochure" [ref=e186]:
+              - /url: https://www.calameo.com/bunzlireland/read/00768267178715ede3cdb
+              - img "Download Our Essentials brochure" [ref=e187]
+          - paragraph [ref=e188]
+        - generic [ref=e189]:
+          - paragraph [ref=e190]:
+            - link "Download Our Essentials brochure" [ref=e191]:
+              - /url: https://www.calameo.com/bunzlireland/read/0076826717deeea74d43f
+              - img "Download Our Essentials brochure" [ref=e192]
+          - paragraph [ref=e193]
+    - generic [ref=e205]:
+      - generic [ref=e206]:
+        - heading "About Us" [level=3] [ref=e207]
+        - list [ref=e208]:
+          - listitem [ref=e209]:
+            - link "About Us" [ref=e210]:
+              - /url: /About
+          - listitem [ref=e211]:
+            - link "Sitemap" [ref=e212]:
+              - /url: /sitemap
+          - listitem [ref=e213]:
+            - link "Catalogues" [ref=e214]:
+              - /url: /Our-Catalogues
+          - listitem [ref=e215]:
+            - link "Healthcare and Government" [ref=e216]:
+              - /url: /Government-Healthcare
+          - listitem [ref=e217]:
+            - link "Retail and Food Service" [ref=e218]:
+              - /url: /Retail-Food-Services
+          - listitem [ref=e219]:
+            - link "Catering and Facilities" [ref=e220]:
+              - /url: /Catering-And-Facilities
+          - listitem [ref=e221]:
+            - link "Safety and Life Science" [ref=e222]:
+              - /url: /Safety-Life-Science
+          - listitem [ref=e223]:
+            - link "Policy Hub" [ref=e224]:
+              - /url: https://www.bunzl.com/about-us/policy-hub/
+          - listitem [ref=e225]:
+            - link "Sustainability Reporting - PLC" [ref=e226]:
+              - /url: https://www.bunzl.com/sustainability/sustainability-reporting/
+          - listitem [ref=e227]:
+            - link "Bunzl Ireland Gender Pay Gap Report 2024" [ref=e228]:
+              - /url: /medias/sys_master/images/images/hcf/h77/8980578730014/EC1317337-Bunzl-Gender-Pay-Gap-Report-2024-1435.pdf
+      - list [ref=e230]:
+        - listitem [ref=e231]:
+          - link "Bunzl Ireland Gender Pay Gap Report 2025" [ref=e232]:
+            - /url: /medias/sys_master/images/images/h1f/hc8/9031736262686/Bunzl-Ireland-Gender-Pay-Gap-Report-2025.pdf
+      - generic [ref=e233]:
+        - heading "Bunzl Ireland" [level=3] [ref=e234]
+        - list [ref=e235]:
+          - listitem [ref=e236]:
+            - link "Get Advantage" [ref=e237]:
+              - /url: /Advantage
+          - listitem [ref=e238]:
+            - link "Brand Shop" [ref=e239]:
+              - /url: /Brands~c~brands?pages=2
+          - listitem [ref=e240]:
+            - link "Chemicals" [ref=e241]:
+              - /url: https://www.bunzlireland.ie/Cleaning-~c~B
+          - listitem [ref=e242]:
+            - link "Janitorial" [ref=e243]:
+              - /url: /Janitorial-and-Floorcare~c~BI
+          - listitem [ref=e244]:
+            - link "Paper Hygiene" [ref=e245]:
+              - /url: /Washroom-and-Paper-Hygiene~c~BC
+          - listitem [ref=e246]:
+            - link "Packaging" [ref=e247]:
+              - /url: /Catering-/Foodservice-Packaging~c~CPPQ
+          - listitem [ref=e248]:
+            - link "PPE" [ref=e249]:
+              - /url: /PPE-and-Safety~c~A
+          - listitem [ref=e250]:
+            - link "Safety" [ref=e251]:
+              - /url: /PPE-and-Safety~c~A
+      - generic [ref=e252]:
+        - heading "Terms and Conditions" [level=3] [ref=e253]
+        - list [ref=e254]:
+          - listitem [ref=e255]:
+            - link "Terms And Conditions" [ref=e256]:
+              - /url: /termsAndConditions
+          - listitem [ref=e257]:
+            - link "Terms of Use" [ref=e258]:
+              - /url: /Terms-Of-Use
+          - listitem [ref=e259]:
+            - link "Privacy Policy & Cookies" [ref=e260]:
+              - /url: /Privacy-policy-and-cookies
+          - listitem [ref=e261]:
+            - link "Modern Slavery" [ref=e262]:
+              - /url: /medias/sys_master/images/images/hdf/h54/9065801023518/Bunzl-Modern-Slavery-Statement-2026.pdf
+          - listitem [ref=e263]:
+            - link "Reach" [ref=e264]:
+              - /url: /Reach
+      - generic [ref=e265]:
+        - heading "Help & Advice" [level=3] [ref=e266]
+        - list [ref=e267]:
+          - listitem [ref=e268]:
+            - link "Blog" [ref=e269]:
+              - /url: /Bunzl-Ireland-Blog~b~bunzlireland_blog
+          - listitem [ref=e270]:
+            - link "FAQ" [ref=e271]:
+              - /url: /faq
+          - listitem [ref=e272]:
+            - link "Contact Us" [ref=e273]:
+              - /url: /Contact-Us
+          - listitem [ref=e274]:
+            - link "Advantage Tutorials" [ref=e275]:
+              - /url: /Advantage-Tutorials
+          - listitem [ref=e276]:
+            - link "Online Ordering Guide" [ref=e277]:
+              - /url: /medias/sys_master/images/images/h91/h18/8909950091294/BunzlIreland-Online-Ordering-Guide-Oct-22.pdf
+          - listitem [ref=e278]:
+            - link "Claim Form" [ref=e279]:
+              - /url: https://www.bunzlireland.ie/medias/sys_master/images/images/hdd/h94/8994100215838/BI-Claim-Form-A4-2025I.pdf
+      - generic [ref=e280]:
+        - heading "Links" [level=3] [ref=e281]
+        - list [ref=e282]:
+          - listitem [ref=e283]:
+            - link "LinkedIn" [ref=e284]:
+              - /url: https://ie.linkedin.com/company/bunzlireland
+          - listitem [ref=e285]:
+            - link "X" [ref=e286]:
+              - /url: https://twitter.com/BunzlIreland
+          - listitem [ref=e287]:
+            - link "Facebook" [ref=e288]:
+              - /url: https://www.facebook.com/BunzlIreland
+          - listitem [ref=e289]:
+            - link "YouTube" [ref=e290]:
+              - /url: https://www.youtube.com/channel/UCCzn5VGWLCbS9dgHulp_YCg
+  - status [ref=e293]
+  - status [ref=e294]
+  - region "Cookie banner" [ref=e296]:
+    - dialog "We Care About Your Privacy" [ref=e297]:
+      - generic [ref=e299]:
+        - generic [ref=e301]:
+          - heading "We Care About Your Privacy" [level=2] [ref=e302]
+          - generic [ref=e303]:
+            - text: By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyse site usage, and assist in our marketing efforts. For more detailed information about the cookies we use, please view our Privacy Policy.
+            - link "More information about your privacy, opens in a new tab" [ref=e304]:
+              - /url: /privacy-policy-and-cookies
+              - text: View our Privacy Policy
+        - generic [ref=e306]:
+          - button "Cookies Settings" [ref=e307] [cursor=pointer]
+          - button "Decline All" [ref=e308] [cursor=pointer]
+          - button "Accept All Cookies" [ref=e309] [cursor=pointer]
+```

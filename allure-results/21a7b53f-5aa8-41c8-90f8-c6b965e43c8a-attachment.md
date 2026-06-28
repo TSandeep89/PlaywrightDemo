@@ -1,0 +1,101 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e5]:
+      - link "Website for automation practice" [ref=e8]:
+        - /url: /
+        - img "Website for automation practice" [ref=e9]
+      - list [ref=e12]:
+        - listitem [ref=e13]:
+          - link " Home" [ref=e14]:
+            - /url: /
+            - generic [ref=e15]: 
+            - text: Home
+        - listitem [ref=e16]:
+          - link " Products" [ref=e17]:
+            - /url: /products
+            - generic [ref=e18]: 
+            - text: Products
+        - listitem [ref=e19]:
+          - link " Cart" [ref=e20]:
+            - /url: /view_cart
+            - generic [ref=e21]: 
+            - text: Cart
+        - listitem [ref=e22]:
+          - link " Signup / Login" [ref=e23]:
+            - /url: /login
+            - generic [ref=e24]: 
+            - text: Signup / Login
+        - listitem [ref=e25]:
+          - link " Test Cases" [ref=e26]:
+            - /url: /test_cases
+            - generic [ref=e27]: 
+            - text: Test Cases
+        - listitem [ref=e28]:
+          - link " API Testing" [ref=e29]:
+            - /url: /api_list
+            - generic [ref=e30]: 
+            - text: API Testing
+        - listitem [ref=e31]:
+          - link " Video Tutorials" [ref=e32]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=e33]: 
+            - text: Video Tutorials
+        - listitem [ref=e34]:
+          - link " Contact us" [ref=e35]:
+            - /url: /contact_us
+            - generic [ref=e36]: 
+            - text: Contact us
+  - generic [ref=e39]:
+    - generic [ref=e41]:
+      - heading "Login to your account" [level=2] [ref=e42]
+      - generic [ref=e43]:
+        - generic: qksmgxkOl8B91XEbfY656iMHNUjTpSHvMkchBWW6uQlIfnN23smepzCKntawe7ts
+        - textbox "Email Address" [ref=e44]
+        - textbox "Password" [ref=e45]
+        - button "Login" [ref=e46] [cursor=pointer]
+    - heading "OR" [level=2] [ref=e48]
+    - generic [ref=e50]:
+      - heading "New User Signup!" [level=2] [ref=e51]
+      - generic [ref=e52]:
+        - generic: qksmgxkOl8B91XEbfY656iMHNUjTpSHvMkchBWW6uQlIfnN23smepzCKntawe7ts
+        - textbox "Name" [ref=e53]
+        - textbox "Email Address" [ref=e54]
+        - generic: signup
+        - button "Signup" [ref=e55] [cursor=pointer]
+  - contentinfo [ref=e56]:
+    - generic [ref=e61]:
+      - heading "Subscription" [level=2] [ref=e62]
+      - generic [ref=e63]:
+        - textbox "Your email address" [ref=e64]
+        - button "" [ref=e65] [cursor=pointer]:
+          - generic [ref=e66]: 
+        - paragraph [ref=e67]:
+          - text: Get the most recent updates from
+          - text: our site and be updated your self...
+    - paragraph [ref=e71]: Copyright © 2021 All rights reserved
+  - text: 
+  - insertion [ref=e72]:
+    - iframe [ref=e75]:
+      - generic [active] [ref=f46e1]:
+        - generic [ref=f46e6]:
+          - generic [ref=f46e7]:
+            - generic "Google Chrome" [ref=f46e9]:
+              - link "Download Chrome" [ref=f46e10] [cursor=pointer]:
+                - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=CZFRHjIg7avPkEPKZ4dkPycSS6QOIl9i7hwGyhomvwxW1kB8QASD9tJ6VAWDl6uiD4A6gAY6Q3LEoyAEBqAMByAPLBKoE_QFP0F44DbLtjm9tJRAcxhb1OftMv5Toze_LWf91dZUyKVjH--DxkHoMUksXbh-laQBc-KKCOBofAPfXo618YAAwYDTJ-lHfjxWa0YtLTM2Mu2KHThXG-9gm9IxMYI1NAhb7uKQtsh8zyIxb9JbXBuKd5LcJsFT96kREMB2idZCNc1NwGy85llXjwbdYTPHucg8kfi-CsIT929404QCESeqbr8MZgcqYbu_KSLwSugYBbMLrCo96w430hGxT3WTRm75A3viqspG5uQbV17j3EVWadIgbrDEJDu50XsR9KOammV5mEOkcQQuwhEN9fW41l3VhRwoaXpXRg0a5kB0rwATslteEywWIBbPA96NXgAfjic0iqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrECqAfCyLEC2AcB0ggzCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljmpbjCrp-VA2ABmgkqaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9jaHJvbWUvZHIvZG93bmxvYWQvsQlLLi0EslYIgoAKAcgLAeALAaIMJWIXChVjb20uZ29vZ2xlLmNocm9tZS5pb3NqAgoAeAGIAQGQAQGqDQJJTsgNAeoNEwi74LnCrp-VAxXyTDgFHUmiJD2IDgnYEwyIFALQFQGYFgHKFgIKAPgWAYAXAbIXBBgBUAa6FwI4AbIYCRIC3mgYASIBANAYAegYAbIZAS_CGQIIAQ&gclid=EAIaIQobChMI89q5wq6flQMV8kw4BR1JoiQ9EAEYASAAEgLUL_D_BwE&num=1&cid=CAQShwIAEQoqgTrImjP-_0mvOkiwhO9LfZgiqnrrysxZ9h-_lVB_ZKUqIBw_Yq0ZCC3t579D81Cuc-91ptl3ZNwumALxtZQWa9oXEEi4kTpAurr9Uop6tVvAXwCPfyHQy1GHe8JjRma592mPgV4Rc3vQ8u31mMRfYGTFbn0c9T6U-V-nQ6JqY9fgwKZoizIayQZPgpvPLfHRZ1-x-XzvxP1wZlkI1UfFL5R2TI1b7PedrY_KUS5laXAtmC7e-6DY51CL5ln-Fw2HYDofKSdI8voO9wloYzpNLuV8lbRcGriXz12RTidgEKedLwT_dhhUgIUFRyn9IsY696-MNmRmqUlm4jBWb1qAMtH5nBgB&sig=AOD64_1aX7Z7ZoRneGNk3BopfTNeVMj-uA&client=ca-pub-1677597403311019&rf=1&nb=0&adurl=https://ad.doubleclick.net/ddm/trackclk/N5295.5087813DEMANDGEN/B34618049.436605945%3Bdc_trk_aid%3D629327307%3Bdc_trk_cid%3D246757563%3Bdc_lat%3D%3Bdc_rdid%3D%3Btag_for_child_directed_treatment%3D%3Btfua%3D%3Bgdpr%3D%24%7BGDPR%7D%3Bgdpr_consent%3D%24%7BGDPR_CONSENT_755%7D%3Bltd%3D%3Bdc_tdv%3D1%3Bdc_pubid%3D8%3Fgad_source%3D5%26gad_campaignid%3D23429242931
+            - link "Browse securely with Chrome's built-in protection from malware, phishing, and other scams. Google Chrome" [ref=f46e12] [cursor=pointer]:
+              - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=CZFRHjIg7avPkEPKZ4dkPycSS6QOIl9i7hwGyhomvwxW1kB8QASD9tJ6VAWDl6uiD4A6gAY6Q3LEoyAEBqAMByAPLBKoE_QFP0F44DbLtjm9tJRAcxhb1OftMv5Toze_LWf91dZUyKVjH--DxkHoMUksXbh-laQBc-KKCOBofAPfXo618YAAwYDTJ-lHfjxWa0YtLTM2Mu2KHThXG-9gm9IxMYI1NAhb7uKQtsh8zyIxb9JbXBuKd5LcJsFT96kREMB2idZCNc1NwGy85llXjwbdYTPHucg8kfi-CsIT929404QCESeqbr8MZgcqYbu_KSLwSugYBbMLrCo96w430hGxT3WTRm75A3viqspG5uQbV17j3EVWadIgbrDEJDu50XsR9KOammV5mEOkcQQuwhEN9fW41l3VhRwoaXpXRg0a5kB0rwATslteEywWIBbPA96NXgAfjic0iqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrECqAfCyLEC2AcB0ggzCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljmpbjCrp-VA2ABmgkqaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9jaHJvbWUvZHIvZG93bmxvYWQvsQlLLi0EslYIgoAKAcgLAeALAaIMJWIXChVjb20uZ29vZ2xlLmNocm9tZS5pb3NqAgoAeAGIAQGQAQGqDQJJTsgNAeoNEwi74LnCrp-VAxXyTDgFHUmiJD2IDgnYEwyIFALQFQGYFgHKFgIKAPgWAYAXAbIXBBgBUAa6FwI4AbIYCRIC3mgYASIBANAYAegYAbIZAS_CGQIIAQ&gclid=EAIaIQobChMI89q5wq6flQMV8kw4BR1JoiQ9EAEYASAAEgLUL_D_BwE&num=1&cid=CAQShwIAEQoqgTrImjP-_0mvOkiwhO9LfZgiqnrrysxZ9h-_lVB_ZKUqIBw_Yq0ZCC3t579D81Cuc-91ptl3ZNwumALxtZQWa9oXEEi4kTpAurr9Uop6tVvAXwCPfyHQy1GHe8JjRma592mPgV4Rc3vQ8u31mMRfYGTFbn0c9T6U-V-nQ6JqY9fgwKZoizIayQZPgpvPLfHRZ1-x-XzvxP1wZlkI1UfFL5R2TI1b7PedrY_KUS5laXAtmC7e-6DY51CL5ln-Fw2HYDofKSdI8voO9wloYzpNLuV8lbRcGriXz12RTidgEKedLwT_dhhUgIUFRyn9IsY696-MNmRmqUlm4jBWb1qAMtH5nBgB&sig=AOD64_1aX7Z7ZoRneGNk3BopfTNeVMj-uA&client=ca-pub-1677597403311019&rf=1&nb=7&adurl=https://ad.doubleclick.net/ddm/trackclk/N5295.5087813DEMANDGEN/B34618049.436605945%3Bdc_trk_aid%3D629327307%3Bdc_trk_cid%3D246757563%3Bdc_lat%3D%3Bdc_rdid%3D%3Btag_for_child_directed_treatment%3D%3Btfua%3D%3Bgdpr%3D%24%7BGDPR%7D%3Bgdpr_consent%3D%24%7BGDPR_CONSENT_755%7D%3Bltd%3D%3Bdc_tdv%3D1%3Bdc_pubid%3D8%3Fgad_source%3D5%26gad_campaignid%3D23429242931
+              - text: Browse securely with Chrome's built-in protection from malware, phishing, and other
+              - text: scams. Google Chrome
+          - link "Download" [ref=f46e15] [cursor=pointer]:
+            - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=CZFRHjIg7avPkEPKZ4dkPycSS6QOIl9i7hwGyhomvwxW1kB8QASD9tJ6VAWDl6uiD4A6gAY6Q3LEoyAEBqAMByAPLBKoE_QFP0F44DbLtjm9tJRAcxhb1OftMv5Toze_LWf91dZUyKVjH--DxkHoMUksXbh-laQBc-KKCOBofAPfXo618YAAwYDTJ-lHfjxWa0YtLTM2Mu2KHThXG-9gm9IxMYI1NAhb7uKQtsh8zyIxb9JbXBuKd5LcJsFT96kREMB2idZCNc1NwGy85llXjwbdYTPHucg8kfi-CsIT929404QCESeqbr8MZgcqYbu_KSLwSugYBbMLrCo96w430hGxT3WTRm75A3viqspG5uQbV17j3EVWadIgbrDEJDu50XsR9KOammV5mEOkcQQuwhEN9fW41l3VhRwoaXpXRg0a5kB0rwATslteEywWIBbPA96NXgAfjic0iqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrECqAfCyLEC2AcB0ggzCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljmpbjCrp-VA2ABmgkqaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9jaHJvbWUvZHIvZG93bmxvYWQvsQlLLi0EslYIgoAKAcgLAeALAaIMJWIXChVjb20uZ29vZ2xlLmNocm9tZS5pb3NqAgoAeAGIAQGQAQGqDQJJTsgNAeoNEwi74LnCrp-VAxXyTDgFHUmiJD2IDgnYEwyIFALQFQGYFgHKFgIKAPgWAYAXAbIXBBgBUAa6FwI4AbIYCRIC3mgYASIBANAYAegYAbIZAS_CGQIIAQ&gclid=EAIaIQobChMI89q5wq6flQMV8kw4BR1JoiQ9EAEYASAAEgLUL_D_BwE&num=1&cid=CAQShwIAEQoqgTrImjP-_0mvOkiwhO9LfZgiqnrrysxZ9h-_lVB_ZKUqIBw_Yq0ZCC3t579D81Cuc-91ptl3ZNwumALxtZQWa9oXEEi4kTpAurr9Uop6tVvAXwCPfyHQy1GHe8JjRma592mPgV4Rc3vQ8u31mMRfYGTFbn0c9T6U-V-nQ6JqY9fgwKZoizIayQZPgpvPLfHRZ1-x-XzvxP1wZlkI1UfFL5R2TI1b7PedrY_KUS5laXAtmC7e-6DY51CL5ln-Fw2HYDofKSdI8voO9wloYzpNLuV8lbRcGriXz12RTidgEKedLwT_dhhUgIUFRyn9IsY696-MNmRmqUlm4jBWb1qAMtH5nBgB&sig=AOD64_1aX7Z7ZoRneGNk3BopfTNeVMj-uA&client=ca-pub-1677597403311019&rf=1&nb=8&adurl=https://ad.doubleclick.net/ddm/trackclk/N5295.5087813DEMANDGEN/B34618049.436605945%3Bdc_trk_aid%3D629327307%3Bdc_trk_cid%3D246757563%3Bdc_lat%3D%3Bdc_rdid%3D%3Btag_for_child_directed_treatment%3D%3Btfua%3D%3Bgdpr%3D%24%7BGDPR%7D%3Bgdpr_consent%3D%24%7BGDPR_CONSENT_755%7D%3Bltd%3D%3Bdc_tdv%3D1%3Bdc_pubid%3D8%3Fgad_source%3D5%26gad_campaignid%3D23429242931
+            - generic [ref=f46e19]:
+              - generic [ref=f46e20]: Download
+              - img [ref=f46e21]
+        - img [ref=f46e26] [cursor=pointer]
+        - button [ref=f46e28] [cursor=pointer]:
+          - img [ref=f46e29]
+        - iframe
+```

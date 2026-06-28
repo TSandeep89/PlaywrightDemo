@@ -1,0 +1,5 @@
+[INFO] 2026-06-18T11:17:25.405Z - Navigating to https://www.saucedemo.com/
+[INFO] 2026-06-18T11:17:27.746Z - Filling #user-name
+[INFO] 2026-06-18T11:17:28.179Z - Filling #password
+[INFO] 2026-06-18T11:17:28.547Z - Clicking #login-button
+[INFO] 2026-06-18T11:17:39.110Z - Clicking [data-test="inventory-item-name"]
